@@ -7,7 +7,7 @@
 | NodeJS              | Event-driven programing for building web services without using threading. | 6, 8, 10 LTS | MIT     | Backend middle service development, Tooling | DMPS, UDS, IDS GRID API, Planner API |
 
 
-## Notable Service Implementation NPM dependencies
+## Notable Service Implementation NPM Dependencies:
 
 | Dependency Name | Description                                                | Version | License    | Where Used                                                                | Used By                              |
 |---------------------|------------------------------------------------------------|---------|------------|---------------------------------------------------------------------------|--------------------------------------|
@@ -29,7 +29,7 @@
 | node-fetch          | Library for making http calls in WHATWG standard           | 2.3.0   | MIT        | When making http requests is necessary                                    | Planner API                          |
 
 
-## Notable Implementation Style NPM dependencies
+## Notable Implementation Style NPM Dependencies:
 | Dependency Name | Description                                          | Version | License    | Used By                              |
 |-----------------|------------------------------------------------------|---------|------------|--------------------------------------|
 | lodash          | Utility library for data processing and manipulation | 4.13.1  | MIT        | IDS GRID API                         |
@@ -41,7 +41,7 @@
 | Babel-core      | JS Transpiler                                        | 7.2.2   | MIT        | DMPS, UDS, IDS GRID API, Planner API |
 
 
-## Testing utilities
+## NodeJS Testing Utilities:
 
 | Dependency Name | Description                   | Version | License      | Used By                 |
 |-----------------|-------------------------------|---------|--------------|-------------------------|
